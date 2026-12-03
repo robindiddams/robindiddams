@@ -5,4 +5,4 @@ I'm your next best friend
 # My work
 
 - **[motd-operator](https://github.com/robindiddams/motd-operator)** - Display messages in Kubernetes via pod names
-- **[hop.report](https://hop.report)** - AI beer release detector
+- **[hop.report](https://hop.report)** - BROKEN AI beer release detector
